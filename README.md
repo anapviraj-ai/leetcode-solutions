@@ -61,3 +61,19 @@ gcc path/to/solution.c -o solution
 - **LeetCode Profile:** [`Vrj_07`](https://leetcode.com/u/Vrj_07/)
 - **Accepted Problems:** Tracked automatically from public LeetCode profile data.
 <!-- LEETCODE_STATS:END -->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+<!---LeetCode Topics End-->
