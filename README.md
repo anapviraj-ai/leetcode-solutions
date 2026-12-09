@@ -73,6 +73,7 @@ gcc path/to/solution.c -o solution
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 ## Sliding Window
 |  |
 | ------- |
@@ -82,6 +83,7 @@ gcc path/to/solution.c -o solution
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 ## Binary Search
 |  |
 | ------- |
@@ -107,4 +109,8 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
