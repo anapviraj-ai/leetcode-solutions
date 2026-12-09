@@ -5,7 +5,12 @@ on:
     branches: [main]
     paths:
       - "[0-9][0-9][0-9][0-9]-*/**"
+      - "stats.json"
   workflow_dispatch:
+
+concurrency:
+  group: organize-solutions
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -14,8 +19,13 @@ jobs:
   organize:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Wait for LeetHub burst commits to settle
+        run: sleep 10
+
+      - name: Check out latest main
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -25,14 +35,20 @@ jobs:
       - name: Move root problem folders into topic directories
         run: python .github/scripts/organize_solutions.py
 
-      - name: Commit organized folders if moved
+      - name: Commit and push with rebase retry
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No folders to move."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A
-            git commit -m "chore: organize LeetCode solutions into topic folders"
-            git push
+            exit 0
           fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: organize LeetCode solutions into topic folders"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
