@@ -1,0 +1,63 @@
+# LeetCode Solutions
+
+Topic-organized accepted solutions from my LeetCode practice ([`Vrj_07`](https://leetcode.com/u/Vrj_07/)).
+
+## Repository Purpose
+
+This repository tracks my Data Structures and Algorithms progress on LeetCode. Every uploaded solution is an **accepted** submission paired with an explanation of the approach and time/space complexity analysis.
+
+## Folder Structure
+
+```text
+leetcode-solutions/
+├── Arrays/
+├── Binary-Search/
+├── Dynamic-Programming/
+├── Graphs/
+├── Greedy/
+├── Hashing/
+├── Linked-List/
+├── Stack-Queue/
+├── Strings/
+├── Trees/
+├── SOLUTION_TEMPLATE.md
+└── README.md
+```
+
+Each problem is stored under its primary topic folder using descriptive filenames (e.g., `Arrays/0001-two-sum/solution.py` and `README.md`, or `Arrays/0001-two-sum.py`).
+
+## Programming Languages
+
+- **Python 3** (primary for DSA practice)
+- **C** (core fundamentals)
+
+## How to Run Solutions
+
+### Python
+```bash
+python path/to/solution.py
+```
+
+### C
+```bash
+gcc path/to/solution.c -o solution
+./solution
+```
+
+## How to Add New Solutions
+
+1. Solve the problem and confirm **Accepted** status on [LeetCode](https://leetcode.com/u/Vrj_07/).
+2. Sync via LeetHub v2 or add manually using [`SOLUTION_TEMPLATE.md`](./SOLUTION_TEMPLATE.md).
+3. Include:
+   - Problem name & link
+   - Programming language
+   - Approach in your own words
+   - Time complexity & Space complexity
+4. Verify no credentials or `.env` files are staged before committing.
+
+## Learning Progress
+
+<!-- LEETCODE_STATS:START -->
+- **LeetCode Profile:** [`Vrj_07`](https://leetcode.com/u/Vrj_07/)
+- **Accepted Problems:** Tracked automatically from public LeetCode profile data.
+<!-- LEETCODE_STATS:END -->
