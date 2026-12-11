@@ -75,6 +75,7 @@ gcc path/to/solution.c -o solution
 | [0005-longest-palindromic-substring](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -102,6 +103,7 @@ gcc path/to/solution.c -o solution
 | [0011-container-with-most-water](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
