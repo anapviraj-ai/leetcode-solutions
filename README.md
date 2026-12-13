@@ -75,6 +75,7 @@ gcc path/to/solution.c -o solution
 | [0005-longest-palindromic-substring](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [1844-replace-all-digits-with-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
