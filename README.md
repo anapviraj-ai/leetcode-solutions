@@ -134,6 +134,7 @@ gcc path/to/solution.c -o solution
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
