@@ -89,6 +89,7 @@ gcc path/to/solution.c -o solution
 | [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
@@ -110,6 +111,7 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Manacher
 |  |
 | ------- |
@@ -133,4 +135,8 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
