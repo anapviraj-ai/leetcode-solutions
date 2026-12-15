@@ -89,6 +89,7 @@ gcc path/to/solution.c -o solution
 | [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [1992-find-all-groups-of-farmland](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -139,5 +140,14 @@ gcc path/to/solution.c -o solution
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
