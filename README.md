@@ -76,6 +76,7 @@ gcc path/to/solution.c -o solution
 | [0006-zigzag-conversion](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [1844-replace-all-digits-with-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -89,6 +90,7 @@ gcc path/to/solution.c -o solution
 | [0014-longest-common-prefix](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -110,6 +112,7 @@ gcc path/to/solution.c -o solution
 | [0011-container-with-most-water](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
