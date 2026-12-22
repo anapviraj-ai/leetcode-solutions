@@ -68,6 +68,7 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -78,6 +79,7 @@ gcc path/to/solution.c -o solution
 | [1844-replace-all-digits-with-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -132,6 +134,7 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
@@ -142,6 +145,7 @@ gcc path/to/solution.c -o solution
 | ------- |
 | [0015-3sum](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
@@ -181,4 +185,8 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
