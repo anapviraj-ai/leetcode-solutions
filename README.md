@@ -154,6 +154,7 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0007-reverse-integer) |
+| [0319-bulb-switcher](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -192,4 +193,8 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
