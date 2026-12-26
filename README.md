@@ -70,6 +70,7 @@ gcc path/to/solution.c -o solution
 | [0003-longest-substring-without-repeating-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -102,6 +103,7 @@ gcc path/to/solution.c -o solution
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
@@ -150,6 +152,7 @@ gcc path/to/solution.c -o solution
 | [0016-3sum-closest](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0016-3sum-closest) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -204,4 +207,8 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
