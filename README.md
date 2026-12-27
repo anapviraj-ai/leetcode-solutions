@@ -83,6 +83,7 @@ gcc path/to/solution.c -o solution
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -160,6 +161,7 @@ gcc path/to/solution.c -o solution
 | [0319-bulb-switcher](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -211,4 +213,5 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
