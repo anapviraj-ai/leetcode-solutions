@@ -102,6 +102,7 @@ gcc path/to/solution.c -o solution
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -132,6 +133,7 @@ gcc path/to/solution.c -o solution
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Manacher
 |  |
@@ -211,9 +213,22 @@ gcc path/to/solution.c -o solution
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anapviraj-ai/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
